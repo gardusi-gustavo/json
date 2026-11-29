@@ -9,7 +9,8 @@ credentials.
 | Workflow | Trigger | `permissions:` |
 | --- | --- | --- |
 | `event-pull-request` | `pull_request` | `contents: read` |
-| `event-tag` | `push: tags` | `contents: write` |
+| `event-release` | `release` | `contents: write` |
+| `agent` | `issue_comment` | `contents: write`, `pull-requests: write`, `issues: write` |
 | `experimental-update` | `workflow_call` | `contents: write`, `pull-requests: write` |
 | `reusable-backup` | `workflow_call` | `contents: read`, `actions: read` |
 | `reusable-ingest` | `workflow_call` | `contents: write`, `pull-requests: write`, `issues: write` |
@@ -22,12 +23,14 @@ Nothing requests `administration`, `workflows`, `actions: write`, `secrets`, or
 ## Consequences
 
 - A pull request created with `GITHUB_TOKEN` does not trigger `pull_request`
-  workflows. Automation prepares a branch and a PR; a human opens or pushes it so
-  CI runs.
+  workflows. Automation prepares a branch and a PR; a human marks it ready or
+  pushes to it so CI runs.
 - A workflow cannot touch another repository. Cross-repository work is a human
   action, coordinated by an issue.
-- Each repository owns its two callers; `package-yml` stores the templates and
+- Each repository owns its three callers; `yaml` stores the templates and
   reusable logic.
+- The agent is comment-driven: only `/agent code` or `/agent adjust` invokes the
+  model.
 
 ## Forbidden
 
@@ -41,5 +44,5 @@ Nothing requests `administration`, `workflows`, `actions: write`, `secrets`, or
 
 ## Related
 
-- [Auth policy](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/auth.json)
-- [Identity and naming](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/identity-naming.md)
+- [Auth policy](https://github.com/gardusi-gustavo/json/blob/main/governance/auth.json)
+- [Identity and naming](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/identity-naming.md)

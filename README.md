@@ -1,6 +1,6 @@
-# contract-json
+# json
 
-Pure JSON Schema contracts and account-level structured governance manifests.
+JSON Schema, OpenAPI 3.1, and account-level structured governance manifests.
 
 ## Layout
 
@@ -8,6 +8,7 @@ Pure JSON Schema contracts and account-level structured governance manifests.
 | `schemas/api/` | API envelopes |
 | `schemas/events/` | event payloads |
 | `schemas/infra/` | repo and workflow contracts |
+| `openapi/` | OpenAPI specification, lint configuration, and examples |
 | `governance/` | inventory, policy, bundle order, rulesets, and archive history |
 
 ## Validation

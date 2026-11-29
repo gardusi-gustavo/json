@@ -14,7 +14,7 @@ Summarise this conversation as one JSON object and nothing else.
   "summary": "what we discussed, in two or three sentences",
   "kind": "idea | decision | bug | question | process",
   "priority": "P0 | P1 | P2 | P3",
-  "repos": ["package-go", "contract-sql", "unknown"],
+  "repos": ["go", "sql", "unknown"],
   "decisions": ["what was decided, if anything"],
   "open_questions": ["what is still unresolved"],
   "actions": ["what should happen next"]
@@ -109,5 +109,5 @@ Labels are applied only when they already exist in the target repository.
 
 ## Related
 
-- [Operating model](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/operating-model.md)
-- [Operating budgets](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/operating.json)
+- [Operating model](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/operating-model.md)
+- [Operating budgets](https://github.com/gardusi-gustavo/json/blob/main/governance/operating.json)

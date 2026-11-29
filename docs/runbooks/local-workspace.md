@@ -1,22 +1,33 @@
 # Local workspace
 
-Conventions for keeping the 46 repositories on one machine, with SSH for the
+Conventions for keeping the public repositories on one machine, with SSH for the
 operator and the built-in `GITHUB_TOKEN` for workflows.
 
 ## Layout
 
 ```text
 ~/github/
-├── contract/     contract-json, contract-proto, contract-graphql, contract-openapi, contract-sql, contract-wit
-├── dashboard/    dashboard-devops, dashboard-lottery, dashboard-news, dashboard-stocks, dashboard-wiki
-├── database/     database-devops, database-lottery, database-news, database-stocks, database-wiki
-├── game/         game-crosswords, game-logic-grid, game-sudoku
-├── package/      package-cpp … package-zig (21 repositories)
-├── meta/         package-yml, gardusi-gustavo
+├── app/          devops, lottery, news, stocks, wiki
+├── contract/     graphql, json, protobuf, sql, webassembly-interface-types, xml
+├── game/         crosswords, logic-grid, sudoku
+├── package/      cplusplus … zig (22 repositories)
+├── meta/         gardusi-gustavo
 └── private/      optional, operator-only (SSH)
 ```
 
-Rule: `github/<prefix>/<repo>`. There is no automation access to `private`.
+Rule: `github/<domain>/<repo>`. There is no automation access to `private`.
+
+Applications own their data:
+
+```text
+app/stocks/
+├── data/stocks/       dated datasets
+├── schemas/           app-local envelope schemas
+├── scripts/           build and verification
+└── .github/workflows/ three event callers
+```
+
+Database-specific schema work belongs to `contract/sql`, not to the application.
 
 ## Credentials
 
@@ -34,24 +45,25 @@ SSH key: `~/.ssh/id_ed25519_github`, registered under **Settings → SSH and GPG
 ## Clone
 
 ```bash
-mkdir -p ~/github/{contract,dashboard,database,game,package,workflow,meta}
-git clone git@github.com:gardusi-gustavo/package-yml.git ~/github/meta/package-yml
+mkdir -p ~/github/{app,contract,game,package,meta}
+git clone git@github.com:gardusi-gustavo/yaml.git ~/github/package/yaml
 ```
 
 The full list of repositories is in
-[workspace.json](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/workspace.json).
+[workspace.json](https://github.com/gardusi-gustavo/json/blob/main/governance/workspace.json).
 Clone each one with its SSH URL; nothing else is required.
 
 ## Workflow surface
 
-Every consumer repository carries exactly two callers:
+Every consumer repository carries exactly three callers:
 
 ```text
 .github/workflows/event-pull-request.yml   pull_request
-.github/workflows/event-tag.yml            push tags
+.github/workflows/event-release.yml        release
+.github/workflows/agent.yml                issue_comment /agent
 ```
 
-Logic lives in `package-yml`, referenced at `release/v1`. No scheduled workflow is
+Logic lives in `yaml`, referenced at `release/v1`. No scheduled workflow is
 installed in a consumer. Repository-specific behaviour lives in `scripts/` and
 `infra/docker/`.
 
@@ -82,5 +94,5 @@ not the operator's SSH key. Workflow files must be pushed over SSH.
 
 ## Related
 
-- [Workflow permissions](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/workflow-permissions.md)
-- [Operating model](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/operating-model.md)
+- [Workflow permissions](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/workflow-permissions.md)
+- [Operating model](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/operating-model.md)

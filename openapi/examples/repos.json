@@ -1,13 +1,13 @@
 [
   {
-    "name": "contract-json",
+    "name": "json",
     "section": "contracts",
     "github": true,
     "gitea_archived": true
   },
   {
-    "name": "database-wiki",
-    "section": "databases",
+    "name": "wiki",
+    "section": "applications",
     "github": true,
     "gitea_archived": false
   }

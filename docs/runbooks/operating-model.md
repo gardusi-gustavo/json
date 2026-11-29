@@ -3,7 +3,7 @@
 How ideas become merged code with a predictable amount of attention and money.
 
 The machine-readable form of this runbook is
-[operating.json](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/operating.json).
+[operating.json](https://github.com/gardusi-gustavo/json/blob/main/governance/operating.json).
 
 ## The loop
 
@@ -199,7 +199,7 @@ Enforcement is technical, not aspirational:
 - a CI check rejects agent scripts containing `gh repo create`, `gh repo delete`,
   `gh issue edit`, `gh pr edit`, or `--force`.
 
-Limits live in [operating.json](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/operating.json):
+Limits live in [operating.json](https://github.com/gardusi-gustavo/json/blob/main/governance/operating.json):
 budgets, per-repository queues, one ready plus two drafts, review size and time,
 aging, and the focus scheduler.
 
@@ -236,7 +236,7 @@ season is.
 
 ## Related
 
-- [Local workspace](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/local-workspace.md)
-- [Portable setup](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/portable-setup.md)
-- [Chat to issue](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/prompts/chat-to-issue.md)
-- [Operating budgets](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/operating.json)
+- [Local workspace](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/local-workspace.md)
+- [Portable setup](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/portable-setup.md)
+- [Chat to issue](https://github.com/gardusi-gustavo/json/blob/main/docs/prompts/chat-to-issue.md)
+- [Operating budgets](https://github.com/gardusi-gustavo/json/blob/main/governance/operating.json)

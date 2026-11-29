@@ -5,14 +5,14 @@ the workflow, and the label.
 
 ## Convention
 
-| Layer | Pattern | pull request | tag |
-| --- | --- | --- | --- |
-| Template | `templates/event/<event>.yml` | `templates/event/pull-request.yml` | `templates/event/tag.yml` |
-| Consumer file | `.github/workflows/event-<event>.yml` | `event-pull-request.yml` | `event-tag.yml` |
-| Workflow name | `event-<event>` | `event-pull-request` | `event-tag` |
-| Job id | `ci` / `release` | `ci` | `release` |
-| Label | `source:<class>` | `source:pr` | `source:release` |
-| Branch | `workflow/<change>` | `workflow/callers` | `workflow/callers` |
+| Layer | Pattern | pull request | release | agent |
+| --- | --- | --- | --- | --- |
+| Template | `templates/event/<event>.yml` | `pull-request.yml` | `release.yml` | `agent.yml` |
+| Consumer file | `.github/workflows/<event>.yml` | `event-pull-request.yml` | `event-release.yml` | `agent.yml` |
+| Workflow name | `event-<event>` / `agent` | `event-pull-request` | `event-release` | `agent` |
+| Job id | `ci` / `release` / `agent` | `ci` | `release` | `agent` |
+| Label | `source:<class>` | `source:pr` | `source:release` | `source:comment` |
+| Branch | `workflow/<change>` | `workflow/callers` | `workflow/callers` | `workflow/callers` |
 
 The caller job stays `ci` for pull requests so the required check context remains
 `ci / ci`.
@@ -21,17 +21,16 @@ The caller job stays `ci` for pull requests so the required check context remain
 
 GitHub does not traverse subdirectories under `.github/workflows`, and `uses:`
 only accepts `.github/workflows/<file>.yml`. The folder structure lives in
-`package-yml/templates/event/`; consumers receive flat `event-*.yml` files.
+`yaml/templates/event/`; consumers receive flat caller files.
 
 ## Repository axes
 
 | Repository | Axis | Holds |
 | --- | --- | --- |
-| `package-yml` | templates and reusable logic | `event-*`, `experimental-*` |
+| `yaml` | templates and reusable logic | `event-*`, `agent`, `experimental-*` |
 
 `workflow-event`, `workflow-manual`, and `workflow-scheduled` are retired. Their
-active content moved to `package-yml`, the database repositories, or the
-governance records.
+active content moved to `yaml` and the governance records.
 
 Job names live in workflows and labels, not in credentials. There are no bot
 accounts and no bot tokens.
@@ -45,5 +44,5 @@ accounts and no bot tokens.
 
 ## Related
 
-- [Workflow permissions](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/workflow-permissions.md)
-- [Auth policy](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/auth.json)
+- [Workflow permissions](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/workflow-permissions.md)
+- [Auth policy](https://github.com/gardusi-gustavo/json/blob/main/governance/auth.json)

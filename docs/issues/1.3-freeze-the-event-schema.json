@@ -8,9 +8,9 @@
   },
   "spec": {
     "summary": "Review events/dataset-updated.schema.json.",
-    "expected_outcome": "The event matches contract-proto.",
+    "expected_outcome": "The event matches protobuf.",
     "acceptance_criteria": [
-      "Fields match proto",
+      "Fields match protobuf",
       "Example validates"
     ]
   },

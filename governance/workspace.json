@@ -3,84 +3,87 @@
   "owner": "gardusi-gustavo",
   "host": "github.com",
   "root": "~/github",
-  "layout": "github/<prefix>/<repo>",
+  "layout": "github/<domain>/<repo>",
   "source_of_truth": "governance/repos.json",
+  "pending_ui_renames": {
+    "gardusi-gustavo/proto": "gardusi-gustavo/protobuf",
+    "gardusi-gustavo/wit": "gardusi-gustavo/webassembly-interface-types",
+    "gardusi-gustavo/package-cpp": "gardusi-gustavo/cplusplus",
+    "gardusi-gustavo/package-cs": "gardusi-gustavo/csharp",
+    "gardusi-gustavo/package-md": "gardusi-gustavo/markdown",
+    "gardusi-gustavo/package-rb": "gardusi-gustavo/ruby",
+    "gardusi-gustavo/package-rs": "gardusi-gustavo/rust",
+    "gardusi-gustavo/package-sh": "gardusi-gustavo/shell",
+    "gardusi-gustavo/package-ts": "gardusi-gustavo/typescript",
+    "gardusi-gustavo/package-ui": "gardusi-gustavo/user-interface",
+    "gardusi-gustavo/package-wat": "gardusi-gustavo/webassembly-text",
+    "gardusi-gustavo/package-yml": "gardusi-gustavo/yaml"
+  },
   "domains": [
     {
-      "domain": "contracts",
-      "prefix": "contract",
+      "domain": "applications",
+      "prefix": "app",
       "repos": [
-        "contract-graphql",
-        "contract-json",
-        "contract-openapi",
-        "contract-proto",
-        "contract-sql",
-        "contract-wit"
-      ]
-    },
-    {
-      "domain": "dashboards",
-      "prefix": "dashboard",
-      "repos": [
-        "dashboard-devops",
-        "dashboard-lottery",
-        "dashboard-news",
-        "dashboard-stocks",
-        "dashboard-wiki"
-      ]
-    },
-    {
-      "domain": "databases",
-      "prefix": "database",
-      "repos": [
-        "database-devops",
-        "database-lottery",
-        "database-news",
-        "database-stocks",
-        "database-wiki"
+        "devops",
+        "lottery",
+        "news",
+        "stocks",
+        "wiki"
       ]
     },
     {
       "domain": "games",
       "prefix": "game",
       "repos": [
-        "game-crosswords",
-        "game-logic-grid",
-        "game-sudoku"
+        "crosswords",
+        "logic-grid",
+        "sudoku"
+      ]
+    },
+    {
+      "domain": "contracts",
+      "prefix": "contract",
+      "repos": [
+        "graphql",
+        "json",
+        "protobuf",
+        "sql",
+        "webassembly-interface-types",
+        "xml"
       ]
     },
     {
       "domain": "packages",
       "prefix": "package",
       "repos": [
-        "package-cpp",
-        "package-cs",
-        "package-docker",
-        "package-elixir",
-        "package-go",
-        "package-java",
-        "package-kotlin",
-        "package-lua",
-        "package-md",
-        "package-php",
-        "package-python",
-        "package-rb",
-        "package-rs",
-        "package-scala",
-        "package-sh",
-        "package-swift",
-        "package-terraform",
-        "package-ts",
-        "package-ui",
-        "package-zig",
-        "package-wat"
+        "cplusplus",
+        "csharp",
+        "docker",
+        "elixir",
+        "go",
+        "java",
+        "kotlin",
+        "lua",
+        "markdown",
+        "php",
+        "python",
+        "ruby",
+        "rust",
+        "scala",
+        "shell",
+        "swift",
+        "terraform",
+        "typescript",
+        "user-interface",
+        "webassembly-text",
+        "yaml",
+        "zig"
       ]
     },
     {
-      "domain": "github",
+      "domain": "meta",
       "prefix": "meta",
       "repos": [
-        "package-yml",
         "gardusi-gustavo"
       ]
     }

@@ -67,8 +67,8 @@ Host github.com
 ## Workspace
 
 ```bash
-mkdir -p ~/github/{contract,dashboard,database,game,package,meta}
-git clone git@github.com:gardusi-gustavo/package-yml.git ~/github/meta/package-yml
+mkdir -p ~/github/{app,contract,game,package,meta}
+git clone git@github.com:gardusi-gustavo/yaml.git ~/github/package/yaml
 ```
 
 Clone the rest with their SSH URLs; the list is in `workspace.json`. No further
@@ -95,5 +95,5 @@ the instructions.
 
 ## Related
 
-- [Local workspace](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/local-workspace.md)
-- [Operating model](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/operating-model.md)
+- [Local workspace](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/local-workspace.md)
+- [Operating model](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/operating-model.md)

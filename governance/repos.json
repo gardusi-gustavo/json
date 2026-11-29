@@ -3,509 +3,451 @@
   "repos": [
     {
       "group": "gardusi-gustavo",
-      "name": "contract-graphql",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/contract-graphql.git",
-      "section": 1,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/contract-graphql"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "contract-json",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/contract-json.git",
-      "section": 1,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/contract-json"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "contract-proto",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/contract-proto.git",
-      "section": 1,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/contract-proto"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "dashboard-devops",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/dashboard-devops.git",
+      "name": "devops",
       "section": 6,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/dashboard-devops"
+      "github": "gardusi-gustavo/devops",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "dashboard-lottery",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/dashboard-lottery.git",
+      "name": "lottery",
       "section": 6,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/dashboard-lottery"
+      "github": "gardusi-gustavo/lottery",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "dashboard-news",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/dashboard-news.git",
+      "name": "news",
       "section": 6,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/dashboard-news"
+      "github": "gardusi-gustavo/news",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "dashboard-stocks",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/dashboard-stocks.git",
+      "name": "stocks",
       "section": 6,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/dashboard-stocks"
+      "github": "gardusi-gustavo/stocks",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "dashboard-wiki",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/dashboard-wiki.git",
+      "name": "wiki",
       "section": 6,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/dashboard-wiki"
+      "github": "gardusi-gustavo/wiki",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "database-devops",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/database-devops.git",
-      "section": 4,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/database-devops"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "database-lottery",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/database-lottery.git",
-      "section": 4,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/database-lottery"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "database-news",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/database-news.git",
-      "section": 4,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/database-news"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "database-stocks",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/database-stocks.git",
-      "section": 4,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/database-stocks"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "game-crosswords",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/game-crosswords.git",
+      "name": "crosswords",
       "section": 5,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/game-crosswords"
+      "github": "gardusi-gustavo/crosswords",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "game-logic-grid",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/game-logic-grid.git",
+      "name": "logic-grid",
       "section": 5,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/game-logic-grid"
+      "github": "gardusi-gustavo/logic-grid",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "game-sudoku",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/game-sudoku.git",
+      "name": "sudoku",
       "section": 5,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/game-sudoku"
+      "github": "gardusi-gustavo/sudoku",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "package-cpp",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-cpp.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-cpp"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-cs",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-cs.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-cs"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-docker",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-docker.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-docker"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-elixir",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-elixir.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-elixir"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-go",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-go.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-go"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-java",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-java.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-java"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-kotlin",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-kotlin.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-kotlin"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-md",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-md.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-md"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-php",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-php.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-php"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-python",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-python.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-python"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-rb",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-rb.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-rb"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-rs",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-rs.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-rs"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-scala",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-scala.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-scala"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-sh",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-sh.git",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "gitea",
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-sh"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "contract-sql",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-sql.git",
+      "name": "graphql",
       "section": 1,
       "visibility": "public",
       "platform": [
         "github"
       ],
-      "github": "gardusi-gustavo/contract-sql",
-      "gitea_archive": "gardusi-gustavo/package-sql"
+      "github": "gardusi-gustavo/graphql",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "package-swift",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-swift.git",
-      "section": 2,
+      "name": "json",
+      "section": 1,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/package-swift"
+      "github": "gardusi-gustavo/json",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "package-terraform",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-terraform.git",
-      "section": 2,
+      "name": "protobuf",
+      "section": 1,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/package-terraform"
+      "github": "gardusi-gustavo/protobuf",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "package-ts",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-ts.git",
-      "section": 2,
+      "name": "sql",
+      "section": 1,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/package-ts"
+      "github": "gardusi-gustavo/sql",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "package-ui",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-ui.git",
-      "section": 2,
+      "name": "webassembly-interface-types",
+      "section": 1,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/package-ui"
+      "github": "gardusi-gustavo/webassembly-interface-types",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
-      "name": "package-zig",
-      "git_path": "/srv/gitea/data/git/repositories/gardusi-gustavo/package-zig.git",
+      "name": "xml",
+      "section": 1,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/xml",
+      "git_path": null,
+      "gitea_archive": null,
+      "status": "planned"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "cplusplus",
       "section": 2,
       "visibility": "public",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/package-zig"
+      "github": "gardusi-gustavo/cplusplus",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "csharp",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/csharp",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "docker",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/docker",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "elixir",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/elixir",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "go",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/go",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "java",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/java",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "kotlin",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/kotlin",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "lua",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/lua",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "markdown",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/markdown",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "php",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/php",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "python",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/python",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "ruby",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/ruby",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "rust",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/rust",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "scala",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/scala",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "shell",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/shell",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "swift",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/swift",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "terraform",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/terraform",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "typescript",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/typescript",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "user-interface",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/user-interface",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "webassembly-text",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/webassembly-text",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "yaml",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/yaml",
+      "git_path": null,
+      "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "zig",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/zig",
+      "git_path": null,
+      "gitea_archive": null
     },
     {
       "group": "human",
       "name": "private",
-      "git_path": "/srv/gitea/data/git/repositories/human/private.git",
       "section": -1,
       "visibility": "private",
       "platform": [
-        "gitea",
         "github"
       ],
-      "github": "gardusi-gustavo/private"
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "contract-openapi",
+      "github": "gardusi-gustavo/private",
       "git_path": null,
-      "section": 1,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/contract-openapi",
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-lua",
-      "git_path": null,
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-lua",
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "database-wiki",
-      "git_path": null,
-      "section": 4,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/database-wiki",
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "contract-wit",
-      "git_path": null,
-      "section": 1,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/contract-wit",
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-wat",
-      "git_path": null,
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-wat",
       "gitea_archive": null
     }
   ],
   "meta": [
-    {
-      "group": "gardusi-gustavo",
-      "name": "package-yml",
-      "section": 0,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/package-yml",
-      "git_path": null
-    },
     {
       "group": "gardusi-gustavo",
       "name": "gardusi-gustavo",
@@ -515,10 +457,25 @@
         "github"
       ],
       "github": "gardusi-gustavo/gardusi-gustavo",
-      "git_path": null
+      "git_path": null,
+      "gitea_archive": null
     }
   ],
-  "total": 43,
+  "pending_ui_renames": {
+    "gardusi-gustavo/proto": "gardusi-gustavo/protobuf",
+    "gardusi-gustavo/wit": "gardusi-gustavo/webassembly-interface-types",
+    "gardusi-gustavo/package-cpp": "gardusi-gustavo/cplusplus",
+    "gardusi-gustavo/package-cs": "gardusi-gustavo/csharp",
+    "gardusi-gustavo/package-md": "gardusi-gustavo/markdown",
+    "gardusi-gustavo/package-rb": "gardusi-gustavo/ruby",
+    "gardusi-gustavo/package-rs": "gardusi-gustavo/rust",
+    "gardusi-gustavo/package-sh": "gardusi-gustavo/shell",
+    "gardusi-gustavo/package-ts": "gardusi-gustavo/typescript",
+    "gardusi-gustavo/package-ui": "gardusi-gustavo/user-interface",
+    "gardusi-gustavo/package-wat": "gardusi-gustavo/webassembly-text",
+    "gardusi-gustavo/package-yml": "gardusi-gustavo/yaml"
+  },
+  "total": 38,
   "retired": [
     {
       "group": "gardusi-gustavo",
@@ -526,7 +483,7 @@
       "github": "gardusi-gustavo/database-agent",
       "retired_at": "2026-11-10",
       "reason": "Dataset and task queue retired; tasks migrated to workflow-manual issues",
-      "successor": "gardusi-gustavo/database-devops"
+      "successor": "gardusi-gustavo/devops"
     },
     {
       "group": "gardusi-gustavo",
@@ -534,31 +491,79 @@
       "github": "gardusi-gustavo/package-cdk",
       "retired_at": "2026-11-10",
       "reason": "Infrastructure consolidated under Terraform",
-      "successor": "gardusi-gustavo/package-terraform"
+      "successor": "gardusi-gustavo/terraform"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "contract-openapi",
+      "github": "gardusi-gustavo/contract-openapi",
+      "retired_at": "2026-11-29",
+      "reason": "OpenAPI 3.1 specification absorbed into json/openapi",
+      "successor": "gardusi-gustavo/json"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "database-devops",
+      "github": "gardusi-gustavo/database-devops",
+      "retired_at": "2026-11-29",
+      "reason": "Data absorbed into devops/data and devops/schemas",
+      "successor": "gardusi-gustavo/devops"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "database-lottery",
+      "github": "gardusi-gustavo/database-lottery",
+      "retired_at": "2026-11-29",
+      "reason": "Data absorbed into lottery/data and lottery/schemas",
+      "successor": "gardusi-gustavo/lottery"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "database-news",
+      "github": "gardusi-gustavo/database-news",
+      "retired_at": "2026-11-29",
+      "reason": "Data absorbed into news/data and news/schemas",
+      "successor": "gardusi-gustavo/news"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "database-stocks",
+      "github": "gardusi-gustavo/database-stocks",
+      "retired_at": "2026-11-29",
+      "reason": "Data absorbed into stocks/data and stocks/schemas",
+      "successor": "gardusi-gustavo/stocks"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "database-wiki",
+      "github": "gardusi-gustavo/database-wiki",
+      "retired_at": "2026-11-29",
+      "reason": "Data absorbed into wiki/data and wiki/schemas",
+      "successor": "gardusi-gustavo/wiki"
     },
     {
       "group": "gardusi-gustavo",
       "name": "workflow-event",
       "github": "gardusi-gustavo/workflow-event",
       "retired_at": "2026-11-13",
-      "reason": "Workflow logic consolidated into package-yml; no per-repo workflow repositories",
-      "successor": "gardusi-gustavo/package-yml"
+      "reason": "Workflow logic consolidated into yaml; no per-repo workflow repositories",
+      "successor": "gardusi-gustavo/yaml"
     },
     {
       "group": "gardusi-gustavo",
       "name": "workflow-manual",
       "github": "gardusi-gustavo/workflow-manual",
       "retired_at": "2026-11-13",
-      "reason": "Workflow logic consolidated into package-yml; no per-repo workflow repositories",
-      "successor": "gardusi-gustavo/package-yml"
+      "reason": "Workflow logic consolidated into yaml; no per-repo workflow repositories",
+      "successor": "gardusi-gustavo/yaml"
     },
     {
       "group": "gardusi-gustavo",
       "name": "workflow-scheduled",
       "github": "gardusi-gustavo/workflow-scheduled",
       "retired_at": "2026-11-13",
-      "reason": "Workflow logic consolidated into package-yml; no per-repo workflow repositories",
-      "successor": "gardusi-gustavo/package-yml"
+      "reason": "Workflow logic consolidated into yaml; no per-repo workflow repositories",
+      "successor": "gardusi-gustavo/yaml"
     }
   ]
 }

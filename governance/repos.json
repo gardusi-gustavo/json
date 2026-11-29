@@ -11,7 +11,8 @@
       ],
       "github": "gardusi-gustavo/devops",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Async operations ingestor and dashboard for health, workflows, PR quotas, and backups."
     },
     {
       "group": "gardusi-gustavo",
@@ -23,7 +24,8 @@
       ],
       "github": "gardusi-gustavo/lottery",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Async lottery ingestor and statistical visualizer."
     },
     {
       "group": "gardusi-gustavo",
@@ -35,7 +37,8 @@
       ],
       "github": "gardusi-gustavo/news",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Async news ingestor and reader."
     },
     {
       "group": "gardusi-gustavo",
@@ -47,7 +50,8 @@
       ],
       "github": "gardusi-gustavo/stocks",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Async B3 market ingestor and visualizer."
     },
     {
       "group": "gardusi-gustavo",
@@ -59,7 +63,8 @@
       ],
       "github": "gardusi-gustavo/wiki",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Async wiki/media ingestor and static knowledge visualizer."
     },
     {
       "group": "gardusi-gustavo",
@@ -71,7 +76,8 @@
       ],
       "github": "gardusi-gustavo/crosswords",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Play-and-forget crossword app: full static UI, no accounts, no progress storage."
     },
     {
       "group": "gardusi-gustavo",
@@ -83,7 +89,8 @@
       ],
       "github": "gardusi-gustavo/logic-grid",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Play-and-forget logic-grid app: full static UI, no accounts, no progress storage."
     },
     {
       "group": "gardusi-gustavo",
@@ -95,7 +102,8 @@
       ],
       "github": "gardusi-gustavo/sudoku",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Play-and-forget Sudoku app: generator, solver, no accounts, no progress storage."
     },
     {
       "group": "gardusi-gustavo",
@@ -107,7 +115,8 @@
       ],
       "github": "gardusi-gustavo/graphql",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Contract registry for GraphQL SDL queries, mutations, and shared types."
     },
     {
       "group": "gardusi-gustavo",
@@ -119,7 +128,8 @@
       ],
       "github": "gardusi-gustavo/json",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Contract registry for JSON Schema, OpenAPI 3.1, and account governance."
     },
     {
       "group": "gardusi-gustavo",
@@ -131,7 +141,8 @@
       ],
       "github": "gardusi-gustavo/protobuf",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Contract registry for Protobuf envelopes, events, and gRPC services."
     },
     {
       "group": "gardusi-gustavo",
@@ -143,7 +154,8 @@
       ],
       "github": "gardusi-gustavo/sql",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Contract registry for relational DDL, migrations, and query patterns."
     },
     {
       "group": "gardusi-gustavo",
@@ -155,7 +167,8 @@
       ],
       "github": "gardusi-gustavo/wit",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Contract registry for WebAssembly Component Model interfaces and worlds."
     },
     {
       "group": "gardusi-gustavo",
@@ -167,7 +180,8 @@
       ],
       "github": "gardusi-gustavo/assembly",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference x86-64 GNU assembly package with a small build-and-run harness."
     },
     {
       "group": "gardusi-gustavo",
@@ -179,7 +193,8 @@
       ],
       "github": "gardusi-gustavo/c",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference C17 package with a Makefile, strict warnings, and tests."
     },
     {
       "group": "gardusi-gustavo",
@@ -191,7 +206,8 @@
       ],
       "github": "gardusi-gustavo/cpp",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference C++20 package for algorithms, headers, CMake, and low-latency utilities."
     },
     {
       "group": "gardusi-gustavo",
@@ -203,7 +219,8 @@
       ],
       "github": "gardusi-gustavo/csharp",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference C#/.NET package with a library, ASP.NET example, tests, and NuGet notes."
     },
     {
       "group": "gardusi-gustavo",
@@ -215,7 +232,8 @@
       ],
       "github": "gardusi-gustavo/css",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference CSS package with tokens, reset, layout, utilities, and components."
     },
     {
       "group": "gardusi-gustavo",
@@ -227,7 +245,8 @@
       ],
       "github": "gardusi-gustavo/docker",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Docker package with multi-stage build and runtime patterns."
     },
     {
       "group": "gardusi-gustavo",
@@ -239,7 +258,8 @@
       ],
       "github": "gardusi-gustavo/go",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Go package with concurrent patterns, tests, and an HTTP example."
     },
     {
       "group": "gardusi-gustavo",
@@ -251,7 +271,8 @@
       ],
       "github": "gardusi-gustavo/haskell",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference GHC package with a small library, executable, and assertion tests."
     },
     {
       "group": "gardusi-gustavo",
@@ -263,7 +284,8 @@
       ],
       "github": "gardusi-gustavo/html",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference HTML package with structural partials for dashboards and documents."
     },
     {
       "group": "gardusi-gustavo",
@@ -275,7 +297,8 @@
       ],
       "github": "gardusi-gustavo/java",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Java/JVM package with Maven XML and Gradle build options."
     },
     {
       "group": "gardusi-gustavo",
@@ -287,7 +310,8 @@
       ],
       "github": "gardusi-gustavo/lua",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Lua package with dependency-free helpers for embedded automation."
     },
     {
       "group": "gardusi-gustavo",
@@ -299,7 +323,8 @@
       ],
       "github": "gardusi-gustavo/markdown",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Markdown package with templates, standards, and community files."
     },
     {
       "group": "gardusi-gustavo",
@@ -311,7 +336,8 @@
       ],
       "github": "gardusi-gustavo/prolog",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference SWI-Prolog package with facts, rules, and PLUnit tests."
     },
     {
       "group": "gardusi-gustavo",
@@ -323,7 +349,8 @@
       ],
       "github": "gardusi-gustavo/python",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Python package with ETL pipelines, utilities, and tests."
     },
     {
       "group": "gardusi-gustavo",
@@ -335,7 +362,8 @@
       ],
       "github": "gardusi-gustavo/ruby",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Ruby package with a gem, CLI example, and Minitest."
     },
     {
       "group": "gardusi-gustavo",
@@ -347,7 +375,8 @@
       ],
       "github": "gardusi-gustavo/rust",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Rust package with a crate, CLI example, and tests."
     },
     {
       "group": "gardusi-gustavo",
@@ -359,7 +388,8 @@
       ],
       "github": "gardusi-gustavo/shell",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference shell package with portable automation, hooks, and agent tooling."
     },
     {
       "group": "gardusi-gustavo",
@@ -371,7 +401,8 @@
       ],
       "github": "gardusi-gustavo/swift",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Swift package with library and Apple runtime examples."
     },
     {
       "group": "gardusi-gustavo",
@@ -383,7 +414,8 @@
       ],
       "github": "gardusi-gustavo/terraform",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Terraform package with modules, HCL, and Kubernetes examples."
     },
     {
       "group": "gardusi-gustavo",
@@ -395,7 +427,8 @@
       ],
       "github": "gardusi-gustavo/typescript",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference TypeScript package with npm utilities and DOM helpers."
     },
     {
       "group": "gardusi-gustavo",
@@ -407,7 +440,8 @@
       ],
       "github": "gardusi-gustavo/wat",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference WebAssembly Text package with source and a runtime harness."
     },
     {
       "group": "gardusi-gustavo",
@@ -419,7 +453,8 @@
       ],
       "github": "gardusi-gustavo/yaml",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference YAML package with reusable Actions workflows, callers, and sync tooling."
     },
     {
       "group": "gardusi-gustavo",
@@ -431,7 +466,8 @@
       ],
       "github": "gardusi-gustavo/zig",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Zig package with memory, C-interop, and cross-compilation examples."
     },
     {
       "group": "human",
@@ -443,7 +479,8 @@
       ],
       "github": "gardusi-gustavo/private",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Operator-only vault for backups, raw notes, and drafts."
     },
     {
       "group": "gardusi-gustavo",
@@ -455,7 +492,8 @@
       ],
       "github": "gardusi-gustavo/kotlin",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Reference Kotlin/JVM package that reuses Java code and adds JVM interop."
     }
   ],
   "meta": [
@@ -469,7 +507,8 @@
       ],
       "github": "gardusi-gustavo/gardusi-gustavo",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "description": "Account profile: taxonomy, operating model, and repository map."
     }
   ],
   "pending_ui_renames": {},

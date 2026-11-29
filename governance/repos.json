@@ -167,8 +167,7 @@
       ],
       "github": "gardusi-gustavo/assembly",
       "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
@@ -180,8 +179,7 @@
       ],
       "github": "gardusi-gustavo/c",
       "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
@@ -217,8 +215,7 @@
       ],
       "github": "gardusi-gustavo/css",
       "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
@@ -254,8 +251,7 @@
       ],
       "github": "gardusi-gustavo/haskell",
       "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
@@ -267,8 +263,7 @@
       ],
       "github": "gardusi-gustavo/html",
       "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
@@ -316,8 +311,7 @@
       ],
       "github": "gardusi-gustavo/prolog",
       "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
+      "gitea_archive": null
     },
     {
       "group": "gardusi-gustavo",
@@ -461,8 +455,7 @@
       ],
       "github": "gardusi-gustavo/kotlin",
       "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
+      "gitea_archive": null
     }
   ],
   "meta": [
@@ -480,15 +473,7 @@
     }
   ],
   "pending_ui_renames": {},
-  "pending_creation": [
-    "html",
-    "css",
-    "assembly",
-    "c",
-    "prolog",
-    "haskell",
-    "kotlin"
-  ],
+  "pending_creation": [],
   "pending_deletion": [
     "package-ui"
   ],

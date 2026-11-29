@@ -193,6 +193,13 @@
           ".json",
           ".md"
         ]
+      },
+      "openapi/": {
+        "allow_extensions": [
+          ".json",
+          ".yaml",
+          ".yml"
+        ]
       }
     },
     "forbid": [

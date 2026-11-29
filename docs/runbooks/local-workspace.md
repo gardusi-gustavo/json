@@ -8,9 +8,9 @@ operator and the built-in `GITHUB_TOKEN` for workflows.
 ```text
 ~/github/
 ├── app/          devops, lottery, news, stocks, wiki
-├── contract/     graphql, json, protobuf, sql, webassembly-interface-types, xml
+├── contract/     graphql, json, protobuf, sql, wit, xml
 ├── game/         crosswords, logic-grid, sudoku
-├── package/      cplusplus … zig (22 repositories)
+├── package/      assembly, c, cpp, csharp, css, docker, go, haskell, html, java, lua, markdown, prolog, python, ruby, rust, shell, swift, terraform, typescript, wat, yaml, zig (23 repositories)
 ├── meta/         gardusi-gustavo
 └── private/      optional, operator-only (SSH)
 ```

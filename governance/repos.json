@@ -147,13 +147,13 @@
     },
     {
       "group": "gardusi-gustavo",
-      "name": "webassembly-interface-types",
+      "name": "wit",
       "section": 1,
       "visibility": "public",
       "platform": [
         "github"
       ],
-      "github": "gardusi-gustavo/webassembly-interface-types",
+      "github": "gardusi-gustavo/wit",
       "git_path": null,
       "gitea_archive": null
     },
@@ -172,13 +172,39 @@
     },
     {
       "group": "gardusi-gustavo",
-      "name": "cplusplus",
+      "name": "assembly",
       "section": 2,
       "visibility": "public",
       "platform": [
         "github"
       ],
-      "github": "gardusi-gustavo/cplusplus",
+      "github": "gardusi-gustavo/assembly",
+      "git_path": null,
+      "gitea_archive": null,
+      "status": "planned"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "c",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/c",
+      "git_path": null,
+      "gitea_archive": null,
+      "status": "planned"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "cpp",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/cpp",
       "git_path": null,
       "gitea_archive": null
     },
@@ -196,6 +222,19 @@
     },
     {
       "group": "gardusi-gustavo",
+      "name": "css",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/css",
+      "git_path": null,
+      "gitea_archive": null,
+      "status": "planned"
+    },
+    {
+      "group": "gardusi-gustavo",
       "name": "docker",
       "section": 2,
       "visibility": "public",
@@ -203,18 +242,6 @@
         "github"
       ],
       "github": "gardusi-gustavo/docker",
-      "git_path": null,
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "elixir",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/elixir",
       "git_path": null,
       "gitea_archive": null
     },
@@ -232,6 +259,32 @@
     },
     {
       "group": "gardusi-gustavo",
+      "name": "haskell",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/haskell",
+      "git_path": null,
+      "gitea_archive": null,
+      "status": "planned"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "html",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/html",
+      "git_path": null,
+      "gitea_archive": null,
+      "status": "planned"
+    },
+    {
+      "group": "gardusi-gustavo",
       "name": "java",
       "section": 2,
       "visibility": "public",
@@ -239,18 +292,6 @@
         "github"
       ],
       "github": "gardusi-gustavo/java",
-      "git_path": null,
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "kotlin",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/kotlin",
       "git_path": null,
       "gitea_archive": null
     },
@@ -280,15 +321,16 @@
     },
     {
       "group": "gardusi-gustavo",
-      "name": "php",
+      "name": "prolog",
       "section": 2,
       "visibility": "public",
       "platform": [
         "github"
       ],
-      "github": "gardusi-gustavo/php",
+      "github": "gardusi-gustavo/prolog",
       "git_path": null,
-      "gitea_archive": null
+      "gitea_archive": null,
+      "status": "planned"
     },
     {
       "group": "gardusi-gustavo",
@@ -323,18 +365,6 @@
         "github"
       ],
       "github": "gardusi-gustavo/rust",
-      "git_path": null,
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "scala",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/scala",
       "git_path": null,
       "gitea_archive": null
     },
@@ -388,25 +418,13 @@
     },
     {
       "group": "gardusi-gustavo",
-      "name": "user-interface",
+      "name": "wat",
       "section": 2,
       "visibility": "public",
       "platform": [
         "github"
       ],
-      "github": "gardusi-gustavo/user-interface",
-      "git_path": null,
-      "gitea_archive": null
-    },
-    {
-      "group": "gardusi-gustavo",
-      "name": "webassembly-text",
-      "section": 2,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/webassembly-text",
+      "github": "gardusi-gustavo/wat",
       "git_path": null,
       "gitea_archive": null
     },
@@ -461,21 +479,20 @@
       "gitea_archive": null
     }
   ],
-  "pending_ui_renames": {
-    "gardusi-gustavo/proto": "gardusi-gustavo/protobuf",
-    "gardusi-gustavo/wit": "gardusi-gustavo/webassembly-interface-types",
-    "gardusi-gustavo/package-cpp": "gardusi-gustavo/cplusplus",
-    "gardusi-gustavo/package-cs": "gardusi-gustavo/csharp",
-    "gardusi-gustavo/package-md": "gardusi-gustavo/markdown",
-    "gardusi-gustavo/package-rb": "gardusi-gustavo/ruby",
-    "gardusi-gustavo/package-rs": "gardusi-gustavo/rust",
-    "gardusi-gustavo/package-sh": "gardusi-gustavo/shell",
-    "gardusi-gustavo/package-ts": "gardusi-gustavo/typescript",
-    "gardusi-gustavo/package-ui": "gardusi-gustavo/user-interface",
-    "gardusi-gustavo/package-wat": "gardusi-gustavo/webassembly-text",
-    "gardusi-gustavo/package-yml": "gardusi-gustavo/yaml"
-  },
-  "total": 38,
+  "pending_ui_renames": {},
+  "pending_creation": [
+    "html",
+    "css",
+    "assembly",
+    "c",
+    "prolog",
+    "haskell",
+    "xml"
+  ],
+  "pending_deletion": [
+    "package-ui"
+  ],
+  "total": 39,
   "retired": [
     {
       "group": "gardusi-gustavo",
@@ -540,6 +557,46 @@
       "retired_at": "2026-11-29",
       "reason": "Data absorbed into wiki/data and wiki/schemas",
       "successor": "gardusi-gustavo/wiki"
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "package-elixir",
+      "github": "gardusi-gustavo/package-elixir",
+      "retired_at": "2026-11-29",
+      "reason": "Removed from the language and format set",
+      "successor": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "package-kotlin",
+      "github": "gardusi-gustavo/package-kotlin",
+      "retired_at": "2026-11-29",
+      "reason": "Removed from the language and format set",
+      "successor": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "package-php",
+      "github": "gardusi-gustavo/package-php",
+      "retired_at": "2026-11-29",
+      "reason": "Removed from the language and format set",
+      "successor": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "package-scala",
+      "github": "gardusi-gustavo/package-scala",
+      "retired_at": "2026-11-29",
+      "reason": "Removed from the language and format set",
+      "successor": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "package-ui",
+      "github": "gardusi-gustavo/package-ui",
+      "retired_at": "2026-11-29",
+      "reason": "Split into html and css",
+      "successor": "gardusi-gustavo/html and gardusi-gustavo/css"
     },
     {
       "group": "gardusi-gustavo",

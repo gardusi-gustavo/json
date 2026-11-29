@@ -5,6 +5,8 @@ operator and the built-in `GITHUB_TOKEN` for workflows.
 
 ## Layout
 
+One folder per profile section:
+
 ```text
 ~/github/
 ├── data-science/  devops, lottery, news, stocks, wiki
@@ -14,7 +16,8 @@ operator and the built-in `GITHUB_TOKEN` for workflows.
 └── private/       operator-only (SSH)
 ```
 
-Rule: `github/<domain>/<repo>`. There is no automation access to `private`.
+Rule: `github/<domain>/<repo>`. The folder name is the same as the profile
+section name.
 
 Applications own their data:
 
@@ -86,7 +89,7 @@ git remote -v
 
 A pull request created by `GITHUB_TOKEN` does not trigger the `pull_request`
 workflow. That is expected: automation prepares a branch and a PR, and a human
-opens or pushes it so CI runs.
+marks it ready or pushes to it so CI runs.
 
 A workflow edit rejected with a permissions error means the token being used is
 not the operator's SSH key. Workflow files must be pushed over SSH.

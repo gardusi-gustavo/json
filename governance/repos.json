@@ -450,6 +450,19 @@
       "github": "gardusi-gustavo/private",
       "git_path": null,
       "gitea_archive": null
+    },
+    {
+      "group": "gardusi-gustavo",
+      "name": "kotlin",
+      "section": 2,
+      "visibility": "public",
+      "platform": [
+        "github"
+      ],
+      "github": "gardusi-gustavo/kotlin",
+      "git_path": null,
+      "gitea_archive": null,
+      "status": "planned"
     }
   ],
   "meta": [
@@ -473,12 +486,13 @@
     "assembly",
     "c",
     "prolog",
-    "haskell"
+    "haskell",
+    "kotlin"
   ],
   "pending_deletion": [
     "package-ui"
   ],
-  "total": 38,
+  "total": 39,
   "retired": [
     {
       "group": "gardusi-gustavo",

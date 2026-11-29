@@ -7,8 +7,8 @@
   "source_of_truth": "governance/repos.json",
   "domains": [
     {
-      "domain": "applications",
-      "prefix": "app",
+      "domain": "data-science",
+      "prefix": "data-science",
       "repos": [
         "devops",
         "lottery",
@@ -19,7 +19,7 @@
     },
     {
       "domain": "games",
-      "prefix": "game",
+      "prefix": "games",
       "repos": [
         "crosswords",
         "logic-grid",
@@ -27,21 +27,15 @@
       ]
     },
     {
-      "domain": "contracts",
-      "prefix": "contract",
+      "domain": "languages",
+      "prefix": "languages",
       "repos": [
         "graphql",
         "json",
         "protobuf",
         "sql",
         "wit",
-        "xml"
-      ]
-    },
-    {
-      "domain": "packages",
-      "prefix": "package",
-      "repos": [
+        "xml",
         "assembly",
         "c",
         "cpp",

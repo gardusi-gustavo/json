@@ -7,12 +7,11 @@ operator and the built-in `GITHUB_TOKEN` for workflows.
 
 ```text
 ~/github/
-├── app/          devops, lottery, news, stocks, wiki
-├── contract/     graphql, json, protobuf, sql, wit, xml
-├── game/         crosswords, logic-grid, sudoku
-├── package/      assembly, c, cpp, csharp, css, docker, go, haskell, html, java, lua, markdown, prolog, python, ruby, rust, shell, swift, terraform, typescript, wat, yaml, zig (23 repositories)
-├── meta/         gardusi-gustavo
-└── private/      optional, operator-only (SSH)
+├── data-science/  devops, lottery, news, stocks, wiki
+├── games/         crosswords, logic-grid, sudoku
+├── languages/     contracts and packages, flat (29 repositories)
+├── meta/          gardusi-gustavo
+└── private/       operator-only (SSH)
 ```
 
 Rule: `github/<domain>/<repo>`. There is no automation access to `private`.
@@ -20,14 +19,14 @@ Rule: `github/<domain>/<repo>`. There is no automation access to `private`.
 Applications own their data:
 
 ```text
-app/stocks/
+data-science/stocks/
 ├── data/stocks/       dated datasets
 ├── schemas/           app-local envelope schemas
 ├── scripts/           build and verification
 └── .github/workflows/ three event callers
 ```
 
-Database-specific schema work belongs to `contract/sql`, not to the application.
+Database-specific schema work belongs to `languages/sql`, not to the application.
 
 ## Credentials
 
@@ -45,8 +44,8 @@ SSH key: `~/.ssh/id_ed25519_github`, registered under **Settings → SSH and GPG
 ## Clone
 
 ```bash
-mkdir -p ~/github/{app,contract,game,package,meta}
-git clone git@github.com:gardusi-gustavo/yaml.git ~/github/package/yaml
+mkdir -p ~/github/{data-science,games,languages,meta,private}
+git clone git@github.com:gardusi-gustavo/yaml.git ~/github/languages/yaml
 ```
 
 The full list of repositories is in

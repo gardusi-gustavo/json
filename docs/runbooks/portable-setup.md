@@ -67,8 +67,8 @@ Host github.com
 ## Workspace
 
 ```bash
-mkdir -p ~/github/{app,contract,game,package,meta}
-git clone git@github.com:gardusi-gustavo/yaml.git ~/github/package/yaml
+mkdir -p ~/github/{data-science,games,languages,meta,private}
+git clone git@github.com:gardusi-gustavo/yaml.git ~/github/languages/yaml
 ```
 
 Clone the rest with their SSH URLs; the list is in `workspace.json`. No further

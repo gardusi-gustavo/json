@@ -159,19 +159,6 @@
     },
     {
       "group": "gardusi-gustavo",
-      "name": "xml",
-      "section": 1,
-      "visibility": "public",
-      "platform": [
-        "github"
-      ],
-      "github": "gardusi-gustavo/xml",
-      "git_path": null,
-      "gitea_archive": null,
-      "status": "planned"
-    },
-    {
-      "group": "gardusi-gustavo",
       "name": "assembly",
       "section": 2,
       "visibility": "public",
@@ -486,13 +473,12 @@
     "assembly",
     "c",
     "prolog",
-    "haskell",
-    "xml"
+    "haskell"
   ],
   "pending_deletion": [
     "package-ui"
   ],
-  "total": 39,
+  "total": 38,
   "retired": [
     {
       "group": "gardusi-gustavo",

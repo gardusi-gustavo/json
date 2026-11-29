@@ -11,7 +11,7 @@ One folder per profile section:
 ~/github/
 ├── data-science/  devops, lottery, news, stocks, wiki
 ├── games/         crosswords, logic-grid, sudoku
-├── languages/     contracts and packages, flat (29 repositories)
+├── languages/     contracts and packages, flat (28 repositories)
 ├── meta/          gardusi-gustavo
 └── private/       operator-only (SSH)
 ```

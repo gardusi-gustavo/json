@@ -1,0 +1,14 @@
+[
+  {
+    "name": "json",
+    "section": "contracts",
+    "github": true,
+    "gitea_archived": true
+  },
+  {
+    "name": "wiki",
+    "section": "applications",
+    "github": true,
+    "gitea_archived": false
+  }
+]

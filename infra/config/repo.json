@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "name": "contract-json",
+  "name": "json",
   "organization": "gardusi-gustavo",
   "layer": 2,
   "kind": "contract",
@@ -192,6 +192,13 @@
         "allow_extensions": [
           ".json",
           ".md"
+        ]
+      },
+      "openapi/": {
+        "allow_extensions": [
+          ".json",
+          ".yaml",
+          ".yml"
         ]
       }
     },
